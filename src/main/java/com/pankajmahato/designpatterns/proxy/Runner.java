@@ -6,7 +6,7 @@ public class Runner {
 
         ConfigService adminService = new ProxyConfigService("ADMIN");
         adminService.updateEndpoint("payment", "/payment");
-        
+
         ConfigService userService = new ProxyConfigService("USER");
         userService.updateEndpoint("payment", "/payment");
     }
