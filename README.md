@@ -16,3 +16,4 @@ Design Patterns
 | 11     | Composite               | [Link](src/main/java/com/pankajmahato/designpatterns/composite/Runner.java)             |
 | 12     | Fly Weight              | [Link](src/main/java/com/pankajmahato/designpatterns/flyweight/Runner.java)             |
 | 13     | Chain of Responsibility | [Link](src/main/java/com/pankajmahato/designpatterns/chainofresponsibility/Runner.java) |
+| 14     | Command                 | [Link](src/main/java/com/pankajmahato/designpatterns/command/Runner.java)               |
