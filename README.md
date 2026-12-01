@@ -19,3 +19,4 @@ Design Patterns
 | 14     | Command                 | [Link](src/main/java/com/pankajmahato/designpatterns/command/Runner.java)               |
 | 15     | Interpreter             | [Link](src/main/java/com/pankajmahato/designpatterns/interpreter/Runner.java)           |
 | 16     | Iterator                | [Link](src/main/java/com/pankajmahato/designpatterns/iterator/Runner.java)              |
+| 17     | Mediator                | [Link](src/main/java/com/pankajmahato/designpatterns/mediator/Runner.java)              |
