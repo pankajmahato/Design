@@ -32,7 +32,7 @@ public class ProducerConsumer {
         int item = queue.poll();
         System.out.println("Consumer consumed item: " + item + " | Queue size: " + queue.size());
         notifyAll();
-        
+
         return item;
     }
 }
