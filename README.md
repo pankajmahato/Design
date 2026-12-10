@@ -37,3 +37,4 @@ Multithreading
 | 3      | Cyclic Barrier      | [Link](src/main/java/com/pankajmahato/multithreading/cyclicbarrier/Runner.java)                           |
 | 4      | Dining Philosophers | [Link](src/main/java/com/pankajmahato/multithreading/problems/diningphilosophers/DiningPhilosophers.java) |
 | 5      | Producer Consumer   | [Link](src/main/java/com/pankajmahato/multithreading/problems/producerconsumer/ProducerConsumerDemo.java) |
+| 6      | Print Odd Even      | [Link](src/main/java/com/pankajmahato/multithreading/problems/printoddeven/OddEvenPrinterDemo.java)       |
