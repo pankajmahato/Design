@@ -30,6 +30,7 @@ Design Patterns
 Multithreading
 ========
 
-| Sl No. | Name          | Solution                                                                                 |
-|--------|---------------|------------------------------------------------------------------------------------------|
-| 1      | Daemon Thread | [Link](src/main/java/com/pankajmahato/multithreading/daemonthread/DaemonThreadDemo.java) |
+| Sl No. | Name             | Solution                                                                                     |
+|--------|------------------|----------------------------------------------------------------------------------------------|
+| 1      | Daemon Thread    | [Link](src/main/java/com/pankajmahato/multithreading/daemonthread/DaemonThreadDemo.java)     |
+| 2      | Count Down Latch | [Link](src/main/java/com/pankajmahato/multithreading/countdownlatch/CountDownLatchDemo.java) |
