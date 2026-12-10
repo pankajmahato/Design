@@ -30,8 +30,9 @@ Design Patterns
 Multithreading
 ========
 
-| Sl No. | Name             | Solution                                                                                     |
-|--------|------------------|----------------------------------------------------------------------------------------------|
-| 1      | Daemon Thread    | [Link](src/main/java/com/pankajmahato/multithreading/daemonthread/DaemonThreadDemo.java)     |
-| 2      | Count Down Latch | [Link](src/main/java/com/pankajmahato/multithreading/countdownlatch/CountDownLatchDemo.java) |
-| 3      | Cyclic Barrier   | [Link](src/main/java/com/pankajmahato/multithreading/cyclicbarrier/Runner.java)              |
+| Sl No. | Name                | Solution                                                                                                  |
+|--------|---------------------|-----------------------------------------------------------------------------------------------------------|
+| 1      | Daemon Thread       | [Link](src/main/java/com/pankajmahato/multithreading/daemonthread/DaemonThreadDemo.java)                  |
+| 2      | Count Down Latch    | [Link](src/main/java/com/pankajmahato/multithreading/countdownlatch/CountDownLatchDemo.java)              |
+| 3      | Cyclic Barrier      | [Link](src/main/java/com/pankajmahato/multithreading/cyclicbarrier/Runner.java)                           |
+| 4      | Dining Philosophers | [Link](src/main/java/com/pankajmahato/multithreading/problems/diningphilosophers/DiningPhilosophers.java) |
