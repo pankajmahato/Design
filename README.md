@@ -39,3 +39,4 @@ Multithreading
 | 5      | Producer Consumer   | [Link](src/main/java/com/pankajmahato/multithreading/problems/producerconsumer/ProducerConsumerDemo.java) |
 | 6      | Print Odd Even      | [Link](src/main/java/com/pankajmahato/multithreading/problems/printoddeven/OddEvenPrinterDemo.java)       |
 | 7      | Fizz Buzz           | [Link](src/main/java/com/pankajmahato/multithreading/problems/fizzbuzz/FizzBuzzDemo.java)                 |
+| 8      | Print 1 2 3         | [Link](src/main/java/com/pankajmahato/multithreading/problems/print123/PrinterDemo.java)                  |
