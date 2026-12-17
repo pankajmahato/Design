@@ -1,3 +1,10 @@
+Low Level Design
+========
+
+| Sl No. | Name         | Solution                                               | Tests                                                                            |
+|--------|--------------|--------------------------------------------------------|----------------------------------------------------------------------------------|
+| 1      | Rate Limiter | [Link](src/main/java/com/pankajmahato/lld/ratelimiter) | [Link](src/test/java/com/pankajmahato/lld/ratelimiter/RateLimiterTestSuite.java) |
+
 Design Patterns
 ========
 

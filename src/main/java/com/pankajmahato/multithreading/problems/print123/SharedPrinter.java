@@ -15,7 +15,7 @@ public class SharedPrinter {
 
                 this.turn = (this.turn + 1) % 3;
             }
-            
+
             notifyAll();
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();

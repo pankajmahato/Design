@@ -1,6 +1,5 @@
-package pankajmahato;
+package com.pankajmahato;
 
-import com.pankajmahato.Main;
 import org.junit.jupiter.api.Test;
 
 import java.io.ByteArrayOutputStream;
